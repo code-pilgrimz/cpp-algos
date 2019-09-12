@@ -1,1 +1,2 @@
 - minor wording
+- tidy up
