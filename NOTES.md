@@ -5,3 +5,4 @@
 - revisit later
 - tidy up
 - TODO clean this
+- minor wording
