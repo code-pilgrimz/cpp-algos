@@ -23,3 +23,4 @@
 - TODO clean this
 - check perf here
 - TODO clean this
+- left a note for myself
