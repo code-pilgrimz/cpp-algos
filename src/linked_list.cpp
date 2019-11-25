@@ -1,0 +1,13 @@
+#include <iostream>
+
+struct Node { int val; Node* next; };
+
+Node* push(Node* head, int v) {
+    return new Node{v, head};
+}
+
+int main() {
+    Node* h = nullptr;
+    for (int i = 0; i < 5; ++i) h = push(h, i);
+    for (Node* n = h; n; n = n->next) std::cout << n->val << ' ';
+}
