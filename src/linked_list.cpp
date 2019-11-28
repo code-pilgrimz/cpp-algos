@@ -12,3 +12,4 @@ int main() {
     for (Node* n = h; n; n = n->next) std::cout << n->val << ' ';
 }
 // minor wording
+// off-by-one, fixed
