@@ -11,3 +11,4 @@ int main() {
     for (int i = 0; i < 5; ++i) h = push(h, i);
     for (Node* n = h; n; n = n->next) std::cout << n->val << ' ';
 }
+// minor wording
