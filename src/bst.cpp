@@ -1,0 +1,11 @@
+#include <iostream>
+
+struct Tree { int v; Tree *l = nullptr, *r = nullptr; };
+
+Tree* insert(Tree* t, int v) {
+    if (!t) return new Tree{v};
+    if (v < t->v) t->l = insert(t->l, v); else t->r = insert(t->r, v);
+    return t;
+}
+
+int main() { return 0; }
