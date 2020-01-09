@@ -10,3 +10,4 @@ void bubble(std::vector<int>& a) {
 int main() { return 0; }
 // revisit later
 // tidy up
+// minor wording
