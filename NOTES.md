@@ -52,3 +52,4 @@
 - check perf here
 - left a note for myself
 - revisit later
+- minor wording
