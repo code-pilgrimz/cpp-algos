@@ -12,3 +12,4 @@ Mat mul(const Mat& a, const Mat& b) {
 
 int main() { return 0; }
 // left a note for myself
+// tidy up
