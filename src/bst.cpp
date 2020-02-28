@@ -22,3 +22,4 @@ int main() { return 0; }
 // off-by-one, fixed
 // left a note for myself
 // check perf here
+// minor wording
