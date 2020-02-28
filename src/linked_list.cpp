@@ -34,3 +34,5 @@ int main() {
 // check perf here
 // check perf here
 // TODO clean this
+
+// TODO free nodes
