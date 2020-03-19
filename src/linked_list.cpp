@@ -38,3 +38,4 @@ int main() {
 // TODO free nodes
 // off-by-one, fixed
 // off-by-one, fixed
+// minor wording
